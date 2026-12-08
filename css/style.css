@@ -22,7 +22,7 @@ html {
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
   color: var(--texto);
   background-color: var(--branco);
   line-height: 1.5;
@@ -58,17 +58,20 @@ body {
 .logo {
   display: inline-flex;
   align-items: center;
+  gap: 6px;
+  color: var(--branco);
   text-decoration: none;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
   flex-shrink: 0;
 }
 
-.logo-img {
-  display: block;
-  height: 46px;
-  width: auto;
-  max-width: 190px;
-  object-fit: contain;
-  border-radius: 6px;
+.logo span {
+  color: var(--amarelo);
+  font-weight: 600;
 }
 
 .btn-menu-mobile {
@@ -91,6 +94,7 @@ body {
   color: var(--branco);
   text-decoration: none;
   font-weight: 500;
+  font-size: 0.96rem;
   white-space: nowrap;
   transition: color 0.2s ease;
 }
@@ -111,7 +115,7 @@ body {
 .btn-secundario {
   display: inline-block;
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 700;
   border-radius: 8px;
   transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
@@ -156,7 +160,7 @@ body {
   display: inline-block;
   background-color: var(--amarelo);
   color: var(--azul-escuro);
-  font-weight: bold;
+  font-weight: 700;
   font-size: 0.9rem;
   padding: 6px 14px;
   border-radius: 999px;
@@ -165,13 +169,14 @@ body {
 
 .hero h1 {
   font-size: 2.2rem;
+  font-weight: 800;
   line-height: 1.2;
   max-width: 740px;
   margin-bottom: 14px;
 }
 
 .subtitulo {
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   max-width: 680px;
   color: #e6eef8;
   margin-bottom: 26px;
@@ -217,7 +222,8 @@ body {
 }
 
 .titulo-secao {
-  font-size: 1.9rem;
+  font-size: 1.85rem;
+  font-weight: 700;
   color: var(--azul-escuro);
   margin-bottom: 10px;
 }
@@ -249,18 +255,19 @@ body {
 
 .card-servico-corpo h3 {
   color: var(--azul-escuro);
-  font-size: 1.18rem;
+  font-size: 1.15rem;
+  font-weight: 700;
   margin-bottom: 10px;
 }
 
 .card-servico-corpo p {
   color: var(--texto-mutado);
-  font-size: 0.96rem;
+  font-size: 0.95rem;
 }
 
 .link-card {
   color: var(--azul-principal);
-  font-weight: bold;
+  font-weight: 700;
   text-decoration: none;
 }
 
@@ -282,7 +289,8 @@ body {
   border: 1px solid #bcccdc;
   padding: 9px 16px;
   border-radius: 999px;
-  font-weight: bold;
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 600;
   font-size: 0.9rem;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
@@ -322,19 +330,20 @@ body {
   background-color: #e6eef8;
   color: var(--azul-principal);
   font-size: 0.8rem;
-  font-weight: bold;
+  font-weight: 700;
   padding: 4px 10px;
   border-radius: 6px;
 }
 
 .card-suprimento h3 {
   color: var(--azul-escuro);
-  font-size: 1.12rem;
+  font-size: 1.1rem;
+  font-weight: 700;
 }
 
 .card-suprimento p {
   color: var(--texto-mutado);
-  font-size: 0.94rem;
+  font-size: 0.93rem;
 }
 
 .btn-suprimento-whats {
@@ -343,7 +352,7 @@ body {
   text-decoration: none;
   background-color: var(--verde-whats);
   color: var(--azul-escuro);
-  font-weight: bold;
+  font-weight: 700;
   font-size: 0.92rem;
   padding: 10px 14px;
   border-radius: 8px;
@@ -372,13 +381,14 @@ body {
 
 .item-faq h3 {
   color: var(--azul-escuro);
-  font-size: 1.08rem;
+  font-size: 1.06rem;
+  font-weight: 700;
   margin-bottom: 8px;
 }
 
 .item-faq p {
   color: var(--texto-mutado);
-  font-size: 0.94rem;
+  font-size: 0.93rem;
 }
 
 /* Diferenciais */
@@ -408,12 +418,13 @@ body {
 .item-diferencial h3 {
   color: var(--amarelo);
   margin-bottom: 8px;
-  font-size: 1.1rem;
+  font-size: 1.08rem;
+  font-weight: 700;
 }
 
 .item-diferencial p {
   color: #e6eef8;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
 }
 
 /* Rodapé e Mapa */
@@ -433,18 +444,19 @@ body {
 .rodape h3,
 .rodape h4 {
   color: var(--amarelo);
+  font-weight: 700;
   margin-bottom: 10px;
 }
 
 .rodape p {
   color: #d9e2ec;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   margin-bottom: 8px;
 }
 
 .destaque-rodape {
   color: var(--amarelo);
-  font-weight: bold;
+  font-weight: 700;
   margin-top: 10px;
 }
 
@@ -467,7 +479,7 @@ body {
 .link-mapa {
   display: inline-block;
   color: var(--amarelo);
-  font-weight: bold;
+  font-weight: 700;
   font-size: 0.92rem;
   text-decoration: none;
   margin-top: 2px;
@@ -494,7 +506,7 @@ body {
   color: var(--azul-escuro);
   border: 2px solid var(--azul-escuro);
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 700;
   font-size: 0.95rem;
   padding: 13px 20px;
   border-radius: 999px;

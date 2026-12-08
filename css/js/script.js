@@ -132,22 +132,15 @@ function configurarMenuMobile() {
   });
 }
 
-function adicionarBotaoFlutuanteWhatsApp() {
-  if (!document.body || document.querySelector(".whats-flutuante")) {
+function configurarBotaoFlutuanteWhatsApp() {
+  const botao = document.getElementById("whats-flutuante");
+  if (!botao) {
     return;
   }
 
-  const botao = document.createElement("a");
   botao.href = criarLinkWhatsApp(
     "Olá! Vim pelo site da R@sec Informática e gostaria de atendimento."
   );
-  botao.target = "_blank";
-  botao.rel = "noopener noreferrer";
-  botao.className = "whats-flutuante";
-  botao.setAttribute("aria-label", "Falar com a R@sec Informática no WhatsApp");
-  botao.textContent = "WhatsApp";
-
-  document.body.appendChild(botao);
 }
 
 function destacarLinkAtivoAoRolar() {
@@ -177,7 +170,7 @@ function iniciarScript() {
   renderizarSuprimentos("todos");
   configurarFiltrosSuprimentos();
   configurarMenuMobile();
-  adicionarBotaoFlutuanteWhatsApp();
+  configurarBotaoFlutuanteWhatsApp();
   destacarLinkAtivoAoRolar();
 }
 
