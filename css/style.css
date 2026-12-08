@@ -52,6 +52,7 @@ body {
   justify-content: space-between;
   gap: 16px;
   min-height: 72px;
+  position: relative;
 }
 
 .logo {
@@ -70,15 +71,27 @@ body {
   border-radius: 6px;
 }
 
+.btn-menu-mobile {
+  display: none;
+  background: transparent;
+  color: var(--branco);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 6px;
+  font-size: 1.25rem;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
 .menu {
   display: flex;
-  gap: 24px;
+  gap: 22px;
 }
 
 .menu a {
   color: var(--branco);
   text-decoration: none;
   font-weight: 500;
+  white-space: nowrap;
   transition: color 0.2s ease;
 }
 
@@ -341,6 +354,32 @@ body {
   transform: translateY(-1px);
 }
 
+/* Como Funciona e Dúvidas Rápidas */
+.grid-faq {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.item-faq {
+  background-color: var(--fundo-suave);
+  border: 1px solid #d9e2ec;
+  border-left: 4px solid var(--amarelo);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.item-faq h3 {
+  color: var(--azul-escuro);
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+
+.item-faq p {
+  color: var(--texto-mutado);
+  font-size: 0.94rem;
+}
+
 /* Diferenciais */
 .secao-escura {
   background-color: var(--azul-escuro);
@@ -435,8 +474,30 @@ body {
 
 /* Responsividade */
 @media (max-width: 768px) {
+  .btn-menu-mobile {
+    display: inline-block;
+  }
+
   .menu {
     display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background-color: var(--azul-escuro);
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 20px 18px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  }
+
+  .menu.aberto {
+    display: flex;
+  }
+
+  .menu a {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   }
 
   .hero {

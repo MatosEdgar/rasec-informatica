@@ -111,6 +111,27 @@ function configurarFiltrosSuprimentos() {
   });
 }
 
+function configurarMenuMobile() {
+  const botaoMenu = document.getElementById("btn-menu-mobile");
+  const menu = document.getElementById("menu-navegacao");
+
+  if (!botaoMenu || !menu) {
+    return;
+  }
+
+  botaoMenu.addEventListener("click", () => {
+    const estaAberto = menu.classList.toggle("aberto");
+    botaoMenu.setAttribute("aria-expanded", String(estaAberto));
+  });
+
+  menu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menu.classList.remove("aberto");
+      botaoMenu.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
 function adicionarBotaoFlutuanteWhatsApp() {
   if (!document.body || document.querySelector(".whats-flutuante")) {
     return;
@@ -155,6 +176,7 @@ function destacarLinkAtivoAoRolar() {
 function iniciarScript() {
   renderizarSuprimentos("todos");
   configurarFiltrosSuprimentos();
+  configurarMenuMobile();
   adicionarBotaoFlutuanteWhatsApp();
   destacarLinkAtivoAoRolar();
 }
