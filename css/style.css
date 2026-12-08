@@ -7,6 +7,7 @@
   --verde-whats-hover: #1ebe5d;
   --branco: #ffffff;
   --fundo-suave: #f4f7fb;
+  --borda-suave: #d9e2ec;
   --texto: #1f2933;
   --texto-mutado: #52606d;
 }
@@ -25,7 +26,7 @@ body {
   font-family: "Poppins", Arial, Helvetica, sans-serif;
   color: var(--texto);
   background-color: var(--branco);
-  line-height: 1.5;
+  line-height: 1.55;
   overflow-x: hidden;
 }
 
@@ -293,117 +294,166 @@ body {
   aspect-ratio: 16 / 8;
 }
 
-/* Seções gerais */
+/* Seções gerais e cabeçalhos */
 .secao {
-  padding: 72px 0;
+  padding: 76px 0;
 }
 
 .secao-cinza {
   background-color: var(--fundo-suave);
-  border-top: 1px solid #d9e2ec;
-  border-bottom: 1px solid #d9e2ec;
+  border-top: 1px solid var(--borda-suave);
+  border-bottom: 1px solid var(--borda-suave);
+}
+
+.cabecalho-secao {
+  margin-bottom: 34px;
+  max-width: 720px;
+}
+
+.etiqueta-secao {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--azul-claro);
+  background-color: #e6eef8;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.etiqueta-secao--amarela {
+  background-color: rgba(245, 183, 0, 0.16);
+  color: var(--amarelo);
 }
 
 .titulo-secao {
-  font-size: 1.85rem;
-  font-weight: 700;
+  font-size: 1.95rem;
+  font-weight: 800;
   color: var(--azul-escuro);
+  line-height: 1.2;
   margin-bottom: 10px;
 }
 
 .descricao-secao {
   color: var(--texto-mutado);
-  margin-bottom: 28px;
-  max-width: 700px;
+  font-size: 0.98rem;
 }
 
-/* Serviços */
+/* 1. Seção de Serviços */
 .grid-servicos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
 }
 
 .card-servico {
-  background-color: var(--fundo-suave);
-  border: 1px solid #d9e2ec;
-  border-top: 4px solid var(--azul-claro);
-  border-radius: 12px;
+  background-color: var(--branco);
+  border: 1px solid var(--borda-suave);
+  border-radius: 14px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+  box-shadow: 0 6px 18px rgba(11, 37, 69, 0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
 .card-servico:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 22px rgba(11, 37, 69, 0.1);
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(11, 37, 69, 0.12);
+  border-color: rgba(29, 99, 184, 0.35);
+}
+
+.card-servico-midia {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--fundo-suave);
+  border-bottom: 1px solid var(--borda-suave);
 }
 
 .card-servico-img {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
+  height: 100%;
   object-fit: cover;
   object-position: center;
-  border-bottom: 1px solid #d9e2ec;
 }
 
 .card-servico-corpo {
-  padding: 18px 20px 10px;
+  padding: 20px 22px 14px;
+  flex: 1;
 }
 
 .card-servico-corpo h3 {
   color: var(--azul-escuro);
-  font-size: 1.12rem;
+  font-size: 1.14rem;
   font-weight: 700;
-  margin-bottom: 8px;
+  line-height: 1.3;
+  margin-bottom: 10px;
 }
 
 .card-servico-corpo p {
   color: var(--texto-mutado);
-  font-size: 0.92rem;
+  font-size: 0.93rem;
+  line-height: 1.55;
 }
 
-.link-card {
-  display: inline-block;
-  padding: 0 20px 18px;
-  color: var(--azul-principal);
-  font-weight: 700;
-  font-size: 0.94rem;
+.card-servico-rodape {
+  padding: 0 22px 22px;
+}
+
+.btn-card-acao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
   text-decoration: none;
+  background-color: var(--azul-escuro);
+  color: var(--branco);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 11px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.link-card:hover {
-  text-decoration: underline;
+.btn-card-acao:hover {
+  background-color: var(--azul-principal);
+  color: var(--amarelo);
 }
 
-/* Suprimentos e Filtros */
+/* 2. Seção de Suprimentos e Recargas */
 .filtros-suprimentos {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 26px;
+  margin-bottom: 28px;
+  padding: 12px;
+  background-color: var(--branco);
+  border: 1px solid var(--borda-suave);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(11, 37, 69, 0.04);
 }
 
 .btn-filtro {
-  background-color: var(--branco);
+  background-color: var(--fundo-suave);
   color: var(--azul-escuro);
-  border: 1px solid #bcccdc;
+  border: 1px solid transparent;
   padding: 9px 16px;
-  border-radius: 999px;
+  border-radius: 8px;
   font-family: "Poppins", Arial, sans-serif;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn-filtro:hover {
-  border-color: var(--azul-principal);
+  border-color: var(--azul-claro);
+  background-color: #e6eef8;
 }
 
 .btn-filtro.ativo {
@@ -414,53 +464,106 @@ body {
 
 .grid-suprimentos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
 }
 
 .card-suprimento {
   background-color: var(--branco);
-  border: 1px solid #d9e2ec;
-  border-radius: 10px;
-  padding: 20px;
+  border: 1px solid var(--borda-suave);
+  border-radius: 14px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 14px;
-  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
+  height: 100%;
+  box-shadow: 0 6px 18px rgba(11, 37, 69, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-suprimento:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(11, 37, 69, 0.1);
+}
+
+.suprimento-vitrine {
+  position: relative;
+  height: 132px;
+  background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-principal) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--borda-suave);
+}
+
+.suprimento-vitrine--com-foto {
+  padding: 0;
+  background: var(--fundo-suave);
+}
+
+.suprimento-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.suprimento-icone-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background-color: rgba(245, 183, 0, 0.16);
+  border: 1px solid rgba(245, 183, 0, 0.45);
+  color: var(--amarelo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .tag-suprimento {
-  display: inline-block;
-  align-self: flex-start;
-  background-color: #e6eef8;
-  color: var(--azul-principal);
-  font-size: 0.8rem;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: var(--amarelo);
+  color: var(--azul-escuro);
+  font-size: 0.75rem;
   font-weight: 700;
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: 999px;
 }
 
-.card-suprimento h3 {
+.card-suprimento-corpo {
+  padding: 18px 20px 14px;
+  flex: 1;
+}
+
+.card-suprimento-corpo h3 {
   color: var(--azul-escuro);
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 8px;
 }
 
-.card-suprimento p {
+.card-suprimento-corpo p {
   color: var(--texto-mutado);
-  font-size: 0.93rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.card-suprimento-rodape {
+  padding: 0 20px 20px;
 }
 
 .btn-suprimento-whats {
-  display: inline-block;
+  display: block;
+  width: 100%;
   text-align: center;
   text-decoration: none;
   background-color: var(--verde-whats);
   color: var(--azul-escuro);
   font-weight: 700;
-  font-size: 0.92rem;
-  padding: 10px 14px;
+  font-size: 0.9rem;
+  padding: 11px 14px;
   border-radius: 8px;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
@@ -470,88 +573,176 @@ body {
   transform: translateY(-1px);
 }
 
-/* Como Funciona e Dúvidas Rápidas */
-.grid-faq {
+/* 3. Seção Como Funciona */
+.grid-etapas {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
 }
 
-.item-faq {
-  background-color: var(--fundo-suave);
-  border: 1px solid #d9e2ec;
-  border-left: 4px solid var(--amarelo);
-  border-radius: 10px;
-  padding: 20px;
+.card-etapa {
+  background-color: var(--branco);
+  border: 1px solid var(--borda-suave);
+  border-top: 4px solid var(--azul-claro);
+  border-radius: 14px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 6px 16px rgba(11, 37, 69, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.item-faq h3 {
+.card-etapa:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 22px rgba(11, 37, 69, 0.1);
+}
+
+.etapa-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.etapa-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--azul-escuro);
+  color: var(--amarelo);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.etapa-icone {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: #e6eef8;
+  color: var(--azul-principal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-etapa h3 {
   color: var(--azul-escuro);
   font-size: 1.06rem;
   font-weight: 700;
+  line-height: 1.3;
   margin-bottom: 8px;
 }
 
-.item-faq p {
+.card-etapa p {
   color: var(--texto-mutado);
-  font-size: 0.93rem;
+  font-size: 0.91rem;
+  line-height: 1.55;
 }
 
-/* Diferenciais */
+/* 4. Seção Por que escolher a R@sec? */
 .secao-escura {
-  background-color: var(--azul-escuro);
+  background: linear-gradient(145deg, #071933 0%, var(--azul-escuro) 55%, var(--azul-principal) 100%);
   color: var(--branco);
 }
 
-.secao-escura .titulo-secao {
+.cabecalho-secao--claro .titulo-secao {
   color: var(--branco);
+}
+
+.cabecalho-secao--claro .descricao-secao {
+  color: #d9e2ec;
 }
 
 .grid-diferenciais {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
-  margin-top: 24px;
 }
 
 .item-diferencial {
   background-color: rgba(255, 255, 255, 0.06);
-  border-left: 4px solid var(--amarelo);
-  padding: 20px;
-  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 4px solid var(--amarelo);
+  padding: 24px 22px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.item-diferencial:hover {
+  transform: translateY(-3px);
+  background-color: rgba(255, 255, 255, 0.09);
+}
+
+.diferencial-icone {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: rgba(245, 183, 0, 0.16);
+  border: 1px solid rgba(245, 183, 0, 0.4);
+  color: var(--amarelo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
 }
 
 .item-diferencial h3 {
   color: var(--amarelo);
   margin-bottom: 8px;
-  font-size: 1.08rem;
+  font-size: 1.1rem;
   font-weight: 700;
 }
 
 .item-diferencial p {
   color: #e6eef8;
   font-size: 0.94rem;
+  line-height: 1.55;
 }
 
-/* Rodapé e Mapa */
+/* 5. Rodapé em 3 Colunas */
 .rodape {
   background-color: #07182d;
   color: var(--branco);
-  padding-top: 52px;
+  padding-top: 56px;
 }
 
 .rodape-conteudo {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 28px;
-  padding-bottom: 36px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+  padding-bottom: 42px;
 }
 
-.rodape h3,
+.rodape-coluna {
+  display: flex;
+  flex-direction: column;
+}
+
+.rodape-logo {
+  align-self: flex-start;
+  margin-bottom: 14px;
+}
+
+.rodape-apresentacao {
+  color: #d9e2ec;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
 .rodape h4 {
   color: var(--amarelo);
+  font-size: 1.05rem;
   font-weight: 700;
-  margin-bottom: 10px;
+  margin-bottom: 14px;
 }
 
 .rodape p {
@@ -560,30 +751,48 @@ body {
   margin-bottom: 8px;
 }
 
+.rodape-endereco {
+  font-weight: 600;
+  color: var(--branco);
+}
+
+.rodape-info-atendimento {
+  margin-bottom: 16px;
+  line-height: 1.55;
+}
+
 .destaque-rodape {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: rgba(245, 183, 0, 0.14);
+  border: 1px solid rgba(245, 183, 0, 0.4);
   color: var(--amarelo);
   font-weight: 700;
-  margin-top: 10px;
+  font-size: 0.88rem;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-top: 4px;
 }
 
 .mapa-wrapper {
   width: 100%;
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
   border: 2px solid rgba(255, 255, 255, 0.16);
-  margin-bottom: 10px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  margin-bottom: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
 }
 
 .mapa-wrapper iframe {
   display: block;
   width: 100%;
-  height: 180px;
+  height: 190px;
   border: 0;
 }
 
 .link-mapa {
   display: inline-block;
+  align-self: flex-start;
   color: var(--amarelo);
   font-weight: 700;
   font-size: 0.92rem;
@@ -595,10 +804,14 @@ body {
   text-decoration: underline;
 }
 
+.rodape-btn-whats {
+  align-self: flex-start;
+}
+
 .rodape-base {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   text-align: center;
-  padding: 16px 20px;
+  padding: 18px 20px;
   font-size: 0.88rem;
   color: #9fb3c8;
 }
@@ -627,6 +840,16 @@ body {
 }
 
 /* Responsividade */
+@media (max-width: 1024px) {
+  .grid-servicos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-etapas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 900px) {
   .hero {
     min-height: auto;
@@ -640,6 +863,11 @@ body {
 
   .hero h1 {
     font-size: 2.15rem;
+  }
+
+  .grid-diferenciais,
+  .rodape-conteudo {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -668,6 +896,19 @@ body {
   .menu a {
     padding: 10px 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .secao {
+    padding: 56px 0;
+  }
+
+  .titulo-secao {
+    font-size: 1.65rem;
+  }
+
+  .grid-servicos,
+  .grid-etapas {
+    grid-template-columns: 1fr;
   }
 
   .hero {
