@@ -247,12 +247,13 @@ body {
   gap: 16px;
 }
 
-.card-servico h3 {
+.card-servico-corpo h3 {
   color: var(--azul-escuro);
   font-size: 1.18rem;
+  margin-bottom: 10px;
 }
 
-.card-servico p {
+.card-servico-corpo p {
   color: var(--texto-mutado);
   font-size: 0.96rem;
 }
