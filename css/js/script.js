@@ -38,6 +38,15 @@ const SUPRIMENTOS = [
       "Olá! Gostaria de consultar tintas para impressora tanque de tinta na R@sec Informática. Modelo: "
   },
   {
+    id: 7,
+    nome: "Papel A4 e Material de Escritório",
+    categoria: "escritorio",
+    etiqueta: "Material de Escritório",
+    descricao: "Resmas de papel, grampeadores, fitas, blocos e itens essenciais de papelaria.",
+    mensagemWhatsApp:
+      "Olá! Vim pelo site da R@sec Informática e gostaria de consultar suprimentos e material de escritório: "
+  },
+  {
     id: 5,
     nome: "Manutenção e Limpeza de Impressoras",
     categoria: "pecas",
