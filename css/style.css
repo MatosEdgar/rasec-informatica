@@ -197,6 +197,12 @@ body {
   padding: 72px 0;
 }
 
+.secao-cinza {
+  background-color: var(--fundo-suave);
+  border-top: 1px solid #d9e2ec;
+  border-bottom: 1px solid #d9e2ec;
+}
+
 .titulo-secao {
   font-size: 1.9rem;
   color: var(--azul-escuro);
@@ -205,8 +211,8 @@ body {
 
 .descricao-secao {
   color: var(--texto-mutado);
-  margin-bottom: 32px;
-  max-width: 680px;
+  margin-bottom: 28px;
+  max-width: 700px;
 }
 
 /* Serviços */
@@ -246,6 +252,93 @@ body {
 
 .link-card:hover {
   text-decoration: underline;
+}
+
+/* Suprimentos e Filtros */
+.filtros-suprimentos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.btn-filtro {
+  background-color: var(--branco);
+  color: var(--azul-escuro);
+  border: 1px solid #bcccdc;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-filtro:hover {
+  border-color: var(--azul-principal);
+}
+
+.btn-filtro.ativo {
+  background-color: var(--azul-escuro);
+  color: var(--amarelo);
+  border-color: var(--azul-escuro);
+}
+
+.grid-suprimentos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card-suprimento {
+  background-color: var(--branco);
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
+}
+
+.tag-suprimento {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #e6eef8;
+  color: var(--azul-principal);
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.card-suprimento h3 {
+  color: var(--azul-escuro);
+  font-size: 1.12rem;
+}
+
+.card-suprimento p {
+  color: var(--texto-mutado);
+  font-size: 0.94rem;
+}
+
+.btn-suprimento-whats {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--verde-whats);
+  color: var(--azul-escuro);
+  font-weight: bold;
+  font-size: 0.92rem;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-suprimento-whats:hover {
+  background-color: var(--verde-whats-hover);
+  transform: translateY(-1px);
 }
 
 /* Diferenciais */

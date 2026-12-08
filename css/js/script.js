@@ -1,8 +1,114 @@
 const WHATSAPP_NUMERO = "5585989021099";
 
+const SUPRIMENTOS = [
+  {
+    id: 1,
+    nome: "Recarga de Toner Laser",
+    categoria: "toners",
+    etiqueta: "Toners",
+    descricao: "Recarga limpa e testada com pó de qualidade para impressão nítida e sem falhas.",
+    mensagemWhatsApp:
+      "Olá! Vim pelo site da R@sec Informática e quero cotar recarga de toner. Modelo da impressora: "
+  },
+  {
+    id: 2,
+    nome: "Toners Compatíveis e Originais",
+    categoria: "toners",
+    etiqueta: "Toners",
+    descricao: "Consulte disponibilidade para impressoras laser de escritório e uso doméstico.",
+    mensagemWhatsApp:
+      "Olá! Gostaria de consultar disponibilidade de toner para minha impressora na R@sec Informática. Modelo: "
+  },
+  {
+    id: 3,
+    nome: "Recarga de Cartuchos Jato de Tinta",
+    categoria: "cartuchos",
+    etiqueta: "Cartuchos e Tintas",
+    descricao: "Recarga de cartuchos coloridos e pretos com teste de impressão.",
+    mensagemWhatsApp:
+      "Olá! Quero saber o valor para recarga de cartucho de tinta na R@sec Informática. Modelo: "
+  },
+  {
+    id: 4,
+    nome: "Tintas para Tanque / Bulk Ink",
+    categoria: "cartuchos",
+    etiqueta: "Cartuchos e Tintas",
+    descricao: "Tintas para reposição em impressoras tanque de tinta com ótimo rendimento.",
+    mensagemWhatsApp:
+      "Olá! Gostaria de consultar tintas para impressora tanque de tinta na R@sec Informática. Modelo: "
+  },
+  {
+    id: 5,
+    nome: "Manutenção e Limpeza de Impressoras",
+    categoria: "pecas",
+    etiqueta: "Manutenção e Peças",
+    descricao: "Limpeza interna, desobstrução e revisão para evitar atolamentos e falhas.",
+    mensagemWhatsApp:
+      "Olá! Preciso de manutenção ou limpeza de impressora na R@sec Informática. Modelo e defeito: "
+  },
+  {
+    id: 6,
+    nome: "Roletes, Fusores e Suprimentos Técnicos",
+    categoria: "pecas",
+    etiqueta: "Manutenção e Peças",
+    descricao: "Troca de componentes desgastados e avaliação técnica com coleta e entrega grátis.",
+    mensagemWhatsApp:
+      "Olá! Quero verificar peças ou reparo de impressora na R@sec Informática. Modelo: "
+  }
+];
+
 function criarLinkWhatsApp(mensagem) {
   const textoCodificado = encodeURIComponent(mensagem);
   return `https://wa.me/${WHATSAPP_NUMERO}?text=${textoCodificado}`;
+}
+
+function renderizarSuprimentos(categoriaSelecionada = "todos") {
+  const container = document.getElementById("lista-suprimentos");
+  if (!container) {
+    return;
+  }
+
+  const itensFiltrados =
+    categoriaSelecionada === "todos"
+      ? SUPRIMENTOS
+      : SUPRIMENTOS.filter((item) => item.categoria === categoriaSelecionada);
+
+  container.innerHTML = itensFiltrados
+    .map(
+      (item) => `
+      <article class="card-suprimento">
+        <span class="tag-suprimento">${item.etiqueta}</span>
+        <h3>${item.nome}</h3>
+        <p>${item.descricao}</p>
+        <a
+          href="${criarLinkWhatsApp(item.mensagemWhatsApp)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-suprimento-whats"
+        >
+          Consultar no WhatsApp
+        </a>
+      </article>
+    `
+    )
+    .join("");
+}
+
+function configurarFiltrosSuprimentos() {
+  const botoesFiltro = document.querySelectorAll(".btn-filtro");
+  if (!botoesFiltro.length) {
+    return;
+  }
+
+  botoesFiltro.forEach((botao) => {
+    botao.addEventListener("click", () => {
+      botoesFiltro.forEach((btn) => btn.classList.remove("ativo"));
+      botao.classList.add("ativo");
+
+      const categoria = botao.getAttribute("data-categoria");
+      renderizarSuprimentos(categoria);
+    });
+  });
 }
 
 function adicionarBotaoFlutuanteWhatsApp() {
@@ -47,6 +153,8 @@ function destacarLinkAtivoAoRolar() {
 }
 
 function iniciarScript() {
+  renderizarSuprimentos("todos");
+  configurarFiltrosSuprimentos();
   adicionarBotaoFlutuanteWhatsApp();
   destacarLinkAtivoAoRolar();
 }

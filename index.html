@@ -15,6 +15,7 @@
 
       <nav class="menu">
         <a href="#servicos">Serviços</a>
+        <a href="#suprimentos">Suprimentos</a>
         <a href="#diferenciais">Diferenciais</a>
         <a href="#contato">Contato</a>
       </nav>
@@ -131,6 +132,24 @@
             </a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="suprimentos" class="secao secao-cinza">
+      <div class="container">
+        <h2 class="titulo-secao">Suprimentos e Recargas em Destaque</h2>
+        <p class="descricao-secao">
+          Filtre por categoria e chame no WhatsApp informando o modelo da sua impressora ou suprimento.
+        </p>
+
+        <div class="filtros-suprimentos" role="group" aria-label="Filtrar suprimentos">
+          <button type="button" class="btn-filtro ativo" data-categoria="todos">Todos</button>
+          <button type="button" class="btn-filtro" data-categoria="toners">Toners</button>
+          <button type="button" class="btn-filtro" data-categoria="cartuchos">Cartuchos e Tintas</button>
+          <button type="button" class="btn-filtro" data-categoria="pecas">Manutenção e Peças</button>
+        </div>
+
+        <div id="lista-suprimentos" class="grid-suprimentos"></div>
       </div>
     </section>
 
