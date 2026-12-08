@@ -6,7 +6,7 @@ function criarLinkWhatsApp(mensagem) {
 }
 
 function adicionarBotaoFlutuanteWhatsApp() {
-  if (document.querySelector(".whats-flutuante")) {
+  if (!document.body || document.querySelector(".whats-flutuante")) {
     return;
   }
 
@@ -46,7 +46,13 @@ function destacarLinkAtivoAoRolar() {
   });
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+function iniciarScript() {
   adicionarBotaoFlutuanteWhatsApp();
   destacarLinkAtivoAoRolar();
-});
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", iniciarScript);
+} else {
+  iniciarScript();
+}
