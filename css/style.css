@@ -271,37 +271,60 @@ body {
 /* Serviços */
 .grid-servicos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 22px;
 }
 
 .card-servico {
   background-color: var(--fundo-suave);
   border: 1px solid #d9e2ec;
   border-top: 4px solid var(--azul-claro);
-  border-radius: 10px;
-  padding: 22px;
+  border-radius: 12px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 16px;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-servico:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(11, 37, 69, 0.1);
+}
+
+.card-servico-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-bottom: 1px solid #d9e2ec;
+}
+
+.card-servico-corpo {
+  padding: 18px 20px 10px;
 }
 
 .card-servico-corpo h3 {
   color: var(--azul-escuro);
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 700;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .card-servico-corpo p {
   color: var(--texto-mutado);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
 }
 
 .link-card {
+  display: inline-block;
+  padding: 0 20px 18px;
   color: var(--azul-principal);
   font-weight: 700;
+  font-size: 0.94rem;
   text-decoration: none;
 }
 
