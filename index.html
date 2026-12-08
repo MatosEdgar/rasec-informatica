@@ -61,22 +61,24 @@
 
   <main id="inicio">
     <section class="hero">
-      <div class="container">
-        <div class="banner-wrapper">
-          <img
-            src="img/banner-rasec.png"
-            alt="R@sec Informática - Soluções em Tecnologia para Você e seu Negócio"
-            class="banner-img"
-          />
-        </div>
+      <div class="container hero-conteudo">
+        <div class="hero-texto">
+          <div class="hero-marca">
+            <span class="hero-marca-icone" aria-hidden="true">
+              <svg viewBox="0 0 36 32" width="24" height="21" fill="none">
+                <path d="M4 27L13 5H18L9 27H4Z" fill="#2b82ff" />
+                <path d="M13 27L22 5H27L18 27H13Z" fill="#f5b700" />
+                <path d="M22 27L31 5H36L27 27H22Z" fill="#ff3b30" />
+              </svg>
+            </span>
+            <span class="hero-marca-nome">R@sec Informática</span>
+          </div>
 
-        <div class="hero-chamada">
-          <p class="selo">Coleta e entrega grátis</p>
-          <h1>Assistência técnica especializada e recarga de cartuchos e toners</h1>
+          <h1>Assistência técnica especializada</h1>
           <p class="subtitulo">
-            Atendimento ágil para computadores, notebooks, impressoras e redes.
-            Escolha o serviço abaixo ou fale direto com nossa equipe pelo WhatsApp.
+            Soluções completas para computadores, notebooks, impressoras e redes
           </p>
+
           <div class="hero-acoes">
             <a
               href="https://wa.me/5585989021099?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20na%20R%40sec%20Inform%C3%A1tica."
@@ -84,9 +86,32 @@
               rel="noopener noreferrer"
               class="btn-primario"
             >
-              Solicitar orçamento no WhatsApp
+              Chamar no WhatsApp
             </a>
-            <a href="#servicos" class="btn-secundario">Conhecer serviços</a>
+            <a href="#como-funciona" class="btn-destaque-amarelo">
+              Coleta e entrega grátis
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-vitrine" aria-label="Equipamentos e soluções da R@sec Informática">
+          <div class="hero-equipamento hero-equipamento--principal">
+            <img
+              src="img/servico-configuracao.png"
+              alt="Impressora multifuncional e notebook configurados pela R@sec Informática"
+            />
+          </div>
+          <div class="hero-equipamento hero-equipamento--secundario">
+            <img
+              src="img/servico-redes.png"
+              alt="Computador, notebook, roteador e soluções de rede"
+            />
+          </div>
+          <div class="hero-equipamento hero-equipamento--apoio">
+            <img
+              src="img/servico-assistencia.png"
+              alt="Manutenção técnica em impressoras e equipamentos"
+            />
           </div>
         </div>
       </div>
@@ -215,163 +240,3 @@
               src="img/servico-suprimentos.png"
               alt="Suprimentos e Material de Escritório"
               class="card-servico-img"
-            />
-            <div class="card-servico-corpo">
-              <h3>Suprimentos e Material de Escritório</h3>
-              <p>
-                Resmas de papel, tintas, cartuchos, toners e itens de papelaria para o dia a dia.
-              </p>
-            </div>
-            <a
-              href="https://wa.me/5585989021099?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20suprimentos%20e%20material%20de%20escrit%C3%B3rio%20na%20R%40sec%20Inform%C3%A1tica."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="link-card"
-            >
-              Consultar itens →
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="suprimentos" class="secao secao-cinza">
-      <div class="container">
-        <h2 class="titulo-secao">Suprimentos e Recargas em Destaque</h2>
-        <p class="descricao-secao">
-          Filtre por categoria e chame no WhatsApp informando o modelo da sua impressora ou item desejado.
-        </p>
-
-        <div class="filtros-suprimentos" role="group" aria-label="Filtrar suprimentos">
-          <button type="button" class="btn-filtro ativo" data-categoria="todos">Todos</button>
-          <button type="button" class="btn-filtro" data-categoria="toners">Toners</button>
-          <button type="button" class="btn-filtro" data-categoria="cartuchos">Cartuchos e Tintas</button>
-          <button type="button" class="btn-filtro" data-categoria="escritorio">Material de Escritório</button>
-          <button type="button" class="btn-filtro" data-categoria="pecas">Manutenção e Peças</button>
-        </div>
-
-        <div id="lista-suprimentos" class="grid-suprimentos"></div>
-      </div>
-    </section>
-
-    <section id="como-funciona" class="secao">
-      <div class="container">
-        <h2 class="titulo-secao">Como Funciona e Dúvidas Rápidas</h2>
-        <p class="descricao-secao">
-          Veja como é simples solicitar atendimento, recarga ou suporte com a R@sec Informática.
-        </p>
-
-        <div class="grid-faq">
-          <article class="item-faq">
-            <h3>1. Chame pelo WhatsApp</h3>
-            <p>
-              Escolha o serviço ou suprimento no site e envie uma mensagem informando o modelo do equipamento ou o problema.
-            </p>
-          </article>
-
-          <article class="item-faq">
-            <h3>2. Avaliação e Orçamento</h3>
-            <p>
-              Nossa equipe tira suas dúvidas, alinha o orçamento e combina o melhor atendimento para você ou sua empresa.
-            </p>
-          </article>
-
-          <article class="item-faq">
-            <h3>3. Coleta e Entrega Grátis</h3>
-            <p>
-              Contamos com coleta e entrega grátis para facilitar o envio e a devolução de equipamentos e recargas.
-            </p>
-          </article>
-
-          <article class="item-faq">
-            <h3>Onde fica a loja?</h3>
-            <p>
-              Estamos na Rua Floriano Peixoto, 1480. Também pode falar direto pelo WhatsApp (85) 98902-1099.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="diferenciais" class="secao secao-escura">
-      <div class="container">
-        <h2 class="titulo-secao">Por que escolher a R@sec Informática?</h2>
-        <div class="grid-diferenciais">
-          <div class="item-diferencial">
-            <h3>Coleta e Entrega Grátis</h3>
-            <p>Buscamos e entregamos seu equipamento ou suprimento com comodidade e segurança.</p>
-          </div>
-          <div class="item-diferencial">
-            <h3>Atendimento Direto</h3>
-            <p>Sem burocracia: você fala direto com quem resolve pelo WhatsApp e acompanha o serviço.</p>
-          </div>
-          <div class="item-diferencial">
-            <h3>Para Você e seu Negócio</h3>
-            <p>Soluções completas tanto para uso residencial quanto para escritórios e empresas.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer id="contato" class="rodape">
-    <div class="container rodape-conteudo">
-      <div>
-        <h3>R@sec Informática</h3>
-        <p>Assistência técnica em informática, impressoras e recarga de cartuchos e toners.</p>
-        <p class="destaque-rodape">Coleta e entrega grátis</p>
-      </div>
-
-      <div>
-        <h4>Endereço e Localização</h4>
-        <div class="mapa-wrapper">
-          <iframe
-            title="Localização R@sec Informática - Rua Floriano Peixoto, 1480"
-            src="https://maps.google.com/maps?q=Rua%20Floriano%20Peixoto%2C%201480%2C%20Fortaleza%20-%20CE&t=&z=16&ie=UTF8&iwloc=&output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
-        </div>
-        <p>Rua Floriano Peixoto, 1480</p>
-        <a
-          href="https://www.google.com/maps/search/?api=1&query=Rua+Floriano+Peixoto,+1480,+Fortaleza+-+CE"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="link-mapa"
-        >
-          Abrir no Google Maps →
-        </a>
-      </div>
-
-      <div>
-        <h4>Contato e Atendimento</h4>
-        <p>WhatsApp: (85) 98902-1099</p>
-        <a
-          href="https://wa.me/5585989021099?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20R%40sec%20Inform%C3%A1tica."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-whats"
-        >
-          Iniciar conversa no WhatsApp
-        </a>
-      </div>
-    </div>
-    <div class="rodape-base">
-      <p>© 2026 R@sec Informática - Todos os direitos reservados.</p>
-    </div>
-  </footer>
-
-  <a
-    id="whats-flutuante"
-    href="https://wa.me/5585989021099?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20R%40sec%20Inform%C3%A1tica%20e%20gostaria%20de%20atendimento."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="whats-flutuante"
-    aria-label="Falar com a R@sec Informática no WhatsApp"
-  >
-    WhatsApp
-  </a>
-
-  <script src="js/script.js"></script>
-</body>
-</html>
