@@ -182,43 +182,30 @@ body {
 
 .hero-conteudo {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.9fr);
   align-items: center;
   gap: 40px;
 }
 
-.hero-marca {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  padding: 6px 14px 6px 8px;
-  border-radius: 999px;
+.hero-logo-wrap {
+  width: 100%;
+  max-width: 480px;
   margin-bottom: 18px;
 }
 
-.hero-marca-icone {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background-color: rgba(7, 25, 51, 0.75);
-}
-
-.hero-marca-nome {
-  font-size: 0.92rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--branco);
+.hero-logo-img {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 18px rgba(4, 15, 32, 0.35));
 }
 
 .hero h1 {
-  font-size: 2.65rem;
+  font-size: 2.95rem;
   font-weight: 800;
-  line-height: 1.12;
+  line-height: 1.1;
   max-width: 580px;
   margin-bottom: 14px;
 }
@@ -979,7 +966,7 @@ body {
   }
 
   .hero h1 {
-    font-size: 2.15rem;
+    font-size: 2.25rem;
   }
 
   .info-categoria-grid,
@@ -1033,8 +1020,14 @@ body {
     padding: 32px 0 44px;
   }
 
+  .hero-logo-wrap,
+  .hero-logo-img {
+    max-width: 260px;
+    margin-bottom: 14px;
+  }
+
   .hero h1 {
-    font-size: 1.85rem;
+    font-size: 1.95rem;
   }
 
   .hero-painel {
