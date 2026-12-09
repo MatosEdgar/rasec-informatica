@@ -123,14 +123,14 @@ body {
 
 .menu {
   display: flex;
-  gap: 24px;
+  gap: 22px;
 }
 
 .menu a {
   color: var(--branco);
   text-decoration: none;
   font-weight: 500;
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   white-space: nowrap;
   transition: color 0.2s ease;
 }
@@ -792,7 +792,7 @@ body {
   line-height: 1.55;
 }
 
-/* 5. Rodapé em 3 Colunas */
+/* 5. Rodapé em 3 Colunas + Seção Quem Somos */
 .rodape {
   background-color: #07182d;
   color: var(--branco);
@@ -894,6 +894,109 @@ body {
   align-self: flex-start;
 }
 
+.rodape-redes-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.rodape-contato-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  color: #e6eef8;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.rodape-contato-item:hover {
+  color: var(--amarelo);
+}
+
+.rodape-contato-icone {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: var(--amarelo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Seção Quem Somos após Contato e antes do botão flutuante WhatsApp */
+.secao-quem-somos {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  background-color: rgba(255, 255, 255, 0.03);
+  padding: 40px 0;
+  scroll-margin-top: 76px;
+}
+
+.quem-somos-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.quem-somos-titulo {
+  color: var(--branco);
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+.quem-somos-texto p {
+  color: #d9e2ec;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+
+.quem-somos-texto p:last-child {
+  margin-bottom: 0;
+}
+
+.quem-somos-texto strong {
+  color: var(--branco);
+}
+
+.quem-somos-destaques {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.quem-somos-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 4px solid var(--amarelo);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.quem-somos-card strong {
+  display: block;
+  color: var(--amarelo);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.quem-somos-card span {
+  display: block;
+  color: #d9e2ec;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
 .rodape-base {
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   text-align: center;
@@ -953,7 +1056,8 @@ body {
 
   .info-categoria-grid,
   .grid-diferenciais,
-  .rodape-conteudo {
+  .rodape-conteudo,
+  .quem-somos-box {
     grid-template-columns: 1fr;
   }
 }
@@ -1019,5 +1123,9 @@ body {
 
   .info-categoria {
     padding: 18px;
+  }
+
+  .secao-quem-somos {
+    padding: 32px 0;
   }
 }
