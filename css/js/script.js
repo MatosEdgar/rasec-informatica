@@ -1,5 +1,48 @@
 const WHATSAPP_NUMERO = "5585989021099";
 
+const INFORMACOES_CATEGORIA = {
+  toners: {
+    titulo: "Por que investir em toner e recarga de qualidade?",
+    motivo:
+      "Em impressoras a laser, o uso de pó inadequado ou cartucho mal recondicionado pode deixar páginas manchadas, espalhar resíduo interno e acelerar o desgaste de fusores e cilindros.",
+    beneficios: [
+      "Redução no custo por página sem abrir mão da nitidez",
+      "Aproveitamento responsável da carcaça do cartucho",
+      "Mais estabilidade em volumes altos de impressão"
+    ]
+  },
+  cartuchos: {
+    titulo: "Por que cuidar bem de cartuchos e tintas?",
+    motivo:
+      "Tinta de baixa qualidade ou longos períodos sem uso podem ressecar ou entupir a cabeça de impressão, gerando falhas em cores, listras e necessidade de limpeza excessiva.",
+    beneficios: [
+      "Cores mais fiéis e impressão contínua no dia a dia",
+      "Menor risco de entupimento e falhas nas linhas",
+      "Economia na reposição frequente para casa ou escritório"
+    ]
+  },
+  escritorio: {
+    titulo: "Por que centralizar suprimentos e material de escritório?",
+    motivo:
+      "A falta de papel, grampos ou itens básicos de rotina interrompe atendimentos, emissões e tarefas administrativas no meio do expediente.",
+    beneficios: [
+      "Praticidade de pedir junto com recargas e manutenção",
+      "Menos deslocamentos e mais agilidade na rotina",
+      "Atendimento direto com coleta e entrega grátis"
+    ]
+  },
+  pecas: {
+    titulo: "Por que fazer manutenção preventiva e troca de peças?",
+    motivo:
+      "Acúmulo de poeira, resíduos de toner e roletes desgastados provocam atolamentos de papel, ruídos e falhas que tendem a se agravar quando ignoradas.",
+    beneficios: [
+      "Previne paradas inesperadas no momento de imprimir",
+      "Prolonga a vida útil da impressora e dos componentes",
+      "Diagnóstico técnico antes de gastar com peças desnecessárias"
+    ]
+  }
+};
+
 const SUPRIMENTOS = [
   {
     id: 1,
@@ -114,6 +157,40 @@ function criarLinkWhatsApp(mensagem) {
   return `https://wa.me/${WHATSAPP_NUMERO}?text=${textoCodificado}`;
 }
 
+function renderizarInfoCategoria(categoriaSelecionada) {
+  const caixaInfo = document.getElementById("info-categoria");
+  if (!caixaInfo) {
+    return;
+  }
+
+  const dados = INFORMACOES_CATEGORIA[categoriaSelecionada];
+  if (!dados) {
+    caixaInfo.hidden = true;
+    caixaInfo.innerHTML = "";
+    return;
+  }
+
+  const itensBeneficio = dados.beneficios
+    .map((beneficio) => `<li>${beneficio}</li>`)
+    .join("");
+
+  caixaInfo.hidden = false;
+  caixaInfo.innerHTML = `
+    <div class="info-categoria-grid">
+      <div>
+        <h3 class="info-categoria-titulo">${dados.titulo}</h3>
+        <p class="info-categoria-motivo">${dados.motivo}</p>
+      </div>
+      <div>
+        <p class="info-categoria-beneficios-titulo">Principais benefícios</p>
+        <ul class="info-categoria-lista">
+          ${itensBeneficio}
+        </ul>
+      </div>
+    </div>
+  `;
+}
+
 function renderizarVitrineSuprimento(item) {
   if (item.imagem) {
     return `
@@ -139,6 +216,8 @@ function renderizarSuprimentos(categoriaSelecionada = "todos") {
   if (!container) {
     return;
   }
+
+  renderizarInfoCategoria(categoriaSelecionada);
 
   const itensFiltrados =
     categoriaSelecionada === "todos"

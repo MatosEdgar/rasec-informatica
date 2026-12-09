@@ -323,7 +323,7 @@
           <span class="etiqueta-secao">Vitrine de Produtos e Recargas</span>
           <h2 class="titulo-secao">Suprimentos e Recargas em Destaque</h2>
           <p class="descricao-secao">
-            Filtre por categoria e chame no WhatsApp informando o modelo da sua impressora ou item desejado.
+            Selecione uma categoria para ver por que vale a pena e os benefícios, ou chame no WhatsApp com o modelo desejado.
           </p>
         </div>
 
@@ -334,6 +334,8 @@
           <button type="button" class="btn-filtro" data-categoria="escritorio">Material de Escritório</button>
           <button type="button" class="btn-filtro" data-categoria="pecas">Manutenção e Peças</button>
         </div>
+
+        <div id="info-categoria" class="info-categoria" hidden aria-live="polite"></div>
 
         <div id="lista-suprimentos" class="grid-suprimentos"></div>
       </div>
@@ -371,175 +373,4 @@
               <span class="etapa-icone" aria-hidden="true">
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M9 11l3 3L22 4" />
-                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
-                </svg>
-              </span>
-            </div>
-            <h3>Avaliação e orçamento</h3>
-            <p>
-              Nossa equipe analisa a demanda, tira dúvidas e apresenta o orçamento antes de executar.
-            </p>
-          </article>
-
-          <article class="card-etapa">
-            <div class="etapa-topo">
-              <span class="etapa-numero">03</span>
-              <span class="etapa-icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M1 3h15v13H1z" />
-                  <path d="M16 8h4l3 3v5h-7V8z" />
-                  <circle cx="5.5" cy="18.5" r="2.5" />
-                  <circle cx="18.5" cy="18.5" r="2.5" />
-                </svg>
-              </span>
-            </div>
-            <h3>Coleta e entrega grátis</h3>
-            <p>
-              Contamos com coleta e entrega grátis para facilitar o envio e a devolução com praticidade.
-            </p>
-          </article>
-
-          <article class="card-etapa">
-            <div class="etapa-topo">
-              <span class="etapa-numero">04</span>
-              <span class="etapa-icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10" />
-                  <path d="M8 12l2.5 2.5L16 9" />
-                </svg>
-              </span>
-            </div>
-            <h3>Atendimento concluído</h3>
-            <p>
-              Serviço ou recarga testada e entregue. Loja na Rua Floriano Peixoto, 1480 e WhatsApp (85) 98902-1099.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="diferenciais" class="secao secao-escura">
-      <div class="container">
-        <div class="cabecalho-secao cabecalho-secao--claro">
-          <span class="etiqueta-secao etiqueta-secao--amarela">Confiança e Agilidade</span>
-          <h2 class="titulo-secao">Por que escolher a R@sec?</h2>
-          <p class="descricao-secao">
-            Compromisso com qualidade técnica, clareza no atendimento e soluções sob medida.
-          </p>
-        </div>
-
-        <div class="grid-diferenciais">
-          <div class="item-diferencial">
-            <span class="diferencial-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M5 12h14" />
-                <path d="M12 5l7 7-7 7" />
-              </svg>
-            </span>
-            <h3>Coleta e Entrega Grátis</h3>
-            <p>Buscamos e entregamos seu equipamento ou suprimento com comodidade e segurança.</p>
-          </div>
-
-          <div class="item-diferencial">
-            <span class="diferencial-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
-              </svg>
-            </span>
-            <h3>Atendimento Direto</h3>
-            <p>Sem burocracia: você fala direto com quem resolve pelo WhatsApp e acompanha o serviço.</p>
-          </div>
-
-          <div class="item-diferencial">
-            <span class="diferencial-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
-                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-              </svg>
-            </span>
-            <h3>Para Você e seu Negócio</h3>
-            <p>Soluções completas tanto para uso residencial quanto para escritórios e empresas.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer id="contato" class="rodape">
-    <div class="container rodape-conteudo">
-      <div class="rodape-coluna">
-        <a href="#inicio" class="logo rodape-logo" aria-label="R@sec Informática - Início">
-          <span class="logo-icone" aria-hidden="true">
-            <svg viewBox="0 0 36 32" width="24" height="21" fill="none">
-              <path d="M4 27L13 5H18L9 27H4Z" fill="#2b82ff" />
-              <path d="M13 27L22 5H27L18 27H13Z" fill="#f5b700" />
-              <path d="M22 27L31 5H36L27 27H22Z" fill="#ff3b30" />
-            </svg>
-          </span>
-          <span class="logo-textos">
-            <strong class="logo-nome">R@sec</strong>
-            <small class="logo-sub">Informática</small>
-          </span>
-        </a>
-        <p class="rodape-apresentacao">
-          Assistência técnica em informática, impressoras, locação, suprimentos e recarga de cartuchos e toners.
-        </p>
-        <p class="destaque-rodape">Coleta e entrega grátis</p>
-      </div>
-
-      <div class="rodape-coluna">
-        <h4>Localização</h4>
-        <div class="mapa-wrapper">
-          <iframe
-            title="Localização R@sec Informática - Rua Floriano Peixoto, 1480"
-            src="https://maps.google.com/maps?q=Rua%20Floriano%20Peixoto%2C%201480%2C%20Fortaleza%20-%20CE&t=&z=16&ie=UTF8&iwloc=&output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
-        </div>
-        <p class="rodape-endereco">Rua Floriano Peixoto, 1480</p>
-        <a
-          href="https://www.google.com/maps/search/?api=1&query=Rua+Floriano+Peixoto,+1480,+Fortaleza+-+CE"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="link-mapa"
-        >
-          Abrir no Google Maps →
-        </a>
-      </div>
-
-      <div class="rodape-coluna">
-        <h4>Contato</h4>
-        <p>WhatsApp: (85) 98902-1099</p>
-        <p class="rodape-info-atendimento">
-          Atendimento ágil para clientes residenciais e empresas, com orçamento e suporte direto.
-        </p>
-        <a
-          href="https://wa.me/5585989021099?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20R%40sec%20Inform%C3%A1tica."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-whats rodape-btn-whats"
-        >
-          Iniciar conversa no WhatsApp
-        </a>
-      </div>
-    </div>
-    <div class="rodape-base">
-      <p>© 2026 R@sec Informática - Todos os direitos reservados.</p>
-    </div>
-  </footer>
-
-  <a
-    id="whats-flutuante"
-    href="https://wa.me/5585989021099?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20R%40sec%20Inform%C3%A1tica%20e%20gostaria%20de%20atendimento."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="whats-flutuante"
-    aria-label="Falar com a R@sec Informática no WhatsApp"
-  >
-    WhatsApp
-  </a>
-
-  <script src="js/script.js"></script>
-</body>
-</html>
+                  <path d="M21 12v7a2 2
