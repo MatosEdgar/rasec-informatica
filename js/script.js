@@ -236,26 +236,32 @@ function configurarBotaoFlutuanteWhatsApp() {
 }
 
 function destacarLinkAtivoAoRolar() {
-  const secoes = document.querySelectorAll("section[id], footer[id]");
+  const alvos = document.querySelectorAll("section[id]");
   const linksMenu = document.querySelectorAll(".menu a");
 
-  window.addEventListener("scroll", () => {
-    let secaoAtual = "";
+  if (!alvos.length || !linksMenu.length) {
+    return;
+  }
 
-    secoes.forEach((secao) => {
-      const topoSecao = secao.offsetTop - 110;
-      if (window.scrollY >= topoSecao) {
-        secaoAtual = secao.getAttribute("id");
+  function atualizarDestaque() {
+    const deslocamentoTopo = 120;
+    let idAtivo = "";
+
+    alvos.forEach((alvo) => {
+      const rect = alvo.getBoundingClientRect();
+      if (rect.top <= deslocamentoTopo) {
+        idAtivo = alvo.getAttribute("id");
       }
     });
 
     linksMenu.forEach((link) => {
-      link.classList.remove("ativo");
-      if (link.getAttribute("href") === `#${secaoAtual}`) {
-        link.classList.add("ativo");
-      }
+      const estaAtivo = idAtivo && link.getAttribute("href") === `#${idAtivo}`;
+      link.classList.toggle("ativo", Boolean(estaAtivo));
     });
-  });
+  }
+
+  window.addEventListener("scroll", atualizarDestaque, { passive: true });
+  atualizarDestaque();
 }
 
 function iniciarScript() {
